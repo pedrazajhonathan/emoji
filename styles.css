@@ -1,226 +1,81 @@
 body{
     margin: 0;
-    padding: 0;
     box-sizing: border-box;
+    background-color: rgb(243, 184, 196);
     overflow-x: hidden;
-    background-color: #f3f1f1;
 }
 header{
     width: 100vw;
-    height: 40vh;
-    position: relative;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
-header .articulo{
-    position: fixed;
-    top: 0;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 50px;
-    background-color: yellow;
-    left: 0;
-    z-index: 1;
-}
-header .articulo input{
-    width: 95%;
-    padding: 0px 10px;
-    box-sizing: border-box;
-    height: 25px;
-    border-color: transparent;
-    border-radius: 15px;
+header h1{
+    text-align: center;
+    font-family: sans-serif;
     font-style: italic;
-    outline: 0;
+    color: #ffff;
 }
-header .articulo input::placeholder{
-    color: rgb(168, 166, 166);
-}
-header .articulo_2{
+.padre{
     width: 95%;
-    height: 80%;
+    padding: 30px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #ffff;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content:space-between;
+    justify-content: center;
     gap: 10px;
-    position: relative;
-    top: 55px;
-    background-color: yellow;
-    border: 1px solid rgb(233, 229, 229);
-    border-radius: 10px;
 }
-header .articulo_2 .item{
-    width: 65%;
+.padre #pregunta{
+    font-family: sans-serif;
+    font-style: italic;
+    color: #f05007;
+    text-align: center;
+    font-size: 1.5em;
+    margin: 0;
+    margin-bottom: 40px;
+    font-weight: 800;
+}
+.padre div{
+    width: 90%;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    display: flex;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    color: #ffff;
+    background-color: rgb(41, 41, 240);
+    border-radius: 10px;
+    font-size: 1.4em;
+}
+
+.container{
+    width: 100%;
     height: 100%;
-    background-color: #fffefe;
-    border-top-right-radius: 100px;
-    border-bottom-right-radius: 100px;
-}
-header .articulo_2 .item p{
-    color: rgb(15, 14, 56);
-    text-align: center;
-    font-size: 1em;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-
-}
-header .articulo_2 .item h1{
-    color: rgb(28, 27, 94);
-    text-align: center;
-    font-size: 2em;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-
-}
-header .articulo_2 img{
-    border-radius: 200px;
-    width: 30%;
-
-}
-
-main{
-    position: relative;
-    width: 100vw;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 40px 0px;
-}
-
-.seccion_one{
-    width: 100vw;
-    height: 300px;
-    display: flex;
-    gap: 20px;
-    align-items: center;
-    overflow-x: scroll;
-    overflow-y: hidden;
-}
-.seccion_one .son{
-    width: 200px;
-    height: 250px;
-    border-radius: 10px;
-    background-color: #fffefe;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-.seccion_one .son img{
-    height: 50%;
-}
-.seccion_one::-webkit-scrollbar{
+    background-color: #ffff;
     display: none;
-}
-.seccion_one .son .father_parrafo{
-    width: 100%;
-    height: 50%;
-    display: flex;
-    gap: 5px;
-    align-items: start;
-    justify-content: center;
-    flex-direction: column;
-    padding: 0px 5px;
-    box-sizing: border-box;
-}
-.seccion_one .son .father_parrafo p{
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: #918d8d;
-    text-transform: capitalize;
-    margin: 0;
-}
-.seccion_one .son .father_parrafo p:nth-child(2){
-    text-decoration-line: line-through;
-    text-decoration-color: #918d8d;
-    text-decoration-style: solid;
-}
-
-
-.seccion_two{
-    width: 95%;
-    display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0px;
-    background-color: #fffefe;
-    border-radius: 5px;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
 }
-.seccion_two h1{
+.container h1{
     text-align: center;
-    font-size: 2em;
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: monospace;
 }
-
-.seccion_two article{
-    width: 100%;
+.container p{
+    text-align: center;
+    font-family: monospace;
+    font-size: 1.3em;
+}
+.aparecer{
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-.seccion_two article .son{
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-.seccion_two .son .item{
-    width: 200px;
-    height: 250px;
-  
-    background-color: #fffefe;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    border: 1px solid rgb(231, 226, 226);
-}
-.seccion_two .son .item img{
-    height: 50%;
-}
-.seccion_two .son .item .father_parrafo{
-    width: 100%;
-    height: 50%;
-    display: flex;
-    gap: 5px;
-    align-items: start;
-    justify-content: center;
-    flex-direction: column;
-    padding: 0px 5px;
-    box-sizing: border-box;
-}
-.seccion_two .son .item .father_parrafo p{
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-    color: #918d8d;
-    text-transform: capitalize;
-    margin: 0;
-}
-.seccion_two .son .item .father_parrafo p:nth-child(2){
-    text-decoration-line: line-through;
-    text-decoration-color: #918d8d;
-    text-decoration-style: solid;
-}
-
-@media (max-width:460px){
-    header .articulo_2 .item{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        width: 70%;
-    }
-    header .articulo_2 .item h1{
-        font-size: 1.3em;
-    }
-    header .articulo_2 .item p{
-        font-size: .6em;
-    }
-
-    .seccion_one .son{
-        padding: 0px 20px;
-    }
-    .seccion_two h1{
-        font-size: 1em;
-        text-align: start;
-    }
-
 }

@@ -1,160 +1,27 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Para Edkaris ❤️</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-
-        body {
-            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 20px;
-            overflow-x: hidden;
-        }
-
-        .card {
-            background: rgba(255, 255, 255, 0.85);
-            backdrop-filter: blur(10px);
-            border-radius: 20px;
-            padding: 40px;
-            max-width: 600px;
-            width: 100%;
-            text-align: center;
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-            animation: fadeIn 1.5s ease-in-out;
-            position: relative;
-        }
-
-        h1 {
-            color: #e63946;
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #ff4d6d;
-            font-size: 1.2rem;
-            margin-bottom: 25px;
-            font-style: italic;
-        }
-
-        p {
-            color: #4a4a4a;
-            font-size: 1.1rem;
-            line-height: 1.8;
-            margin-bottom: 25px;
-        }
-
-        .heart-btn {
-            background-color: #ff4d6d;
-            color: white;
-            border: none;
-            padding: 12px 30px;
-            font-size: 1rem;
-            border-radius: 50px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
-        }
-
-        .heart-btn:hover {
-            background-color: #c9184a;
-            transform: translateY(-3px);
-            box-shadow: 0 8px 20px rgba(255, 77, 109, 0.6);
-        }
-
-        .hidden-message {
-            display: none;
-            margin-top: 20px;
-            color: #590d22;
-            font-weight: bold;
-            font-size: 1.2rem;
-            animation: fadeIn 1s ease-in-out;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .floating-heart {
-            position: absolute;
-            font-size: 1.5rem;
-            color: #ff4d6d;
-            animation: float 4s infinite linear;
-            opacity: 0.7;
-        }
-
-        @keyframes float {
-            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
-            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
-        }
-    </style>
+    <title>Quiz para mi novia❤❤</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-
-    <div class="card">
-        <h1>Para Edkaris ✨</h1>
-        <div class="subtitle">El amor de mi vida💖💖</div>
-        
-        <p id="parrafo">
-            
-        </p>
-
-        <button class="heart-btn" onclick="showMessage()">Toca aquí ❤️</button>
-
-        <div id="extra-message" class="hidden-message">
-            ¡Eres lo mejor que me ha pasado! 💕
+    <header>
+        <h1 id="title" class="title">preguntas para ti amor, responde con calma y sinceridad</h1>
+        <div class="padre">
+            <p id="pregunta"></p>    
+            <div class="botom" id="botom_1" onclick="run(0)"></div>
+            <div class="botom" id="botom_2" onclick="run(1)"></div>
+            <div class="botom" id="botom_3" onclick="run(2)"></div>
+            <div class="botom" id="botom_4" onclick="run(3)"></div>
         </div>
+    </header>
+    <div class="container" id="container">
+        <h1>informe de respuestas</h1>
+        <div class="father" id="father"></div>
+        <p>muchas gracias por estar en mi vida amorrrr TE AMOOO❤❤❤</p>
     </div>
-
-    <script>
-
-        let texto = "amorrrr de mi corazon eres tan hermosa que me faltan palabras para expresar lo que siento por ti, tus ojos tan hermosos que brillan con la luz del sol, son practicamente hermosos, TE AMOOOOOOOOOOO"
-        let i = 0
-        let parrafo = document.getElementById("parrafo")
-
-        setTimeout(() => {
-            setInterval(() => {
-                if(i < texto.length){
-                    parrafo.textContent += texto.charAt(i)
-                    i++
-                }
-            }, 100);
-        }, 1000);
-
-        function showMessage() {
-            const msg = document.getElementById('extra-message');
-            msg.style.display = 'block';
-            createHearts();
-        }
-
-        function createHearts() {
-            const card = document.querySelector('.card');
-            for (let i = 0; i < 10; i++) {
-                const heart = document.createElement('div');
-                heart.classList.add('floating-heart');
-                heart.innerHTML = '❤️';
-                heart.style.left = Math.random() * 80 + 10 + '%';
-                heart.style.top = Math.random() * 50 + 50 + '%';
-                heart.style.animationDuration = (Math.random() * 2 + 2) + 's';
-                card.appendChild(heart);
-
-                setTimeout(() => {
-                    heart.remove();
-                }, 3000);
-            }
-        }
-    </script>
 </body>
 </html>
