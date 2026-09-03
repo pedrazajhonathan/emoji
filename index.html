@@ -1,27 +1,181 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quiz para mi novia❤❤</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="texto.js" defer></script>
+    <title>Para Edakaris, de Jhonathan</title>
+    <style>
+        :root {
+            --primary: #ff6b81;
+            --secondary: #ff758c;
+            --bg: #fff0f3;
+            --card-bg: #ffffff;
+            --text: #2d3436;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .part-title {
+            text-align: center;
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .part-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--primary);
+            margin: 0.5rem auto 0;
+            border-radius: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-top: 0;
+            font-size: 1.4rem;
+            border-bottom: 2px solid var(--bg);
+            padding-bottom: 0.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--card-bg);
+            color: var(--text);
+            border-top: 1px solid #ffe0e6;
+        }
+
+        footer p {
+            margin: 0;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
+
     <header>
-        <h1 id="title" class="title">preguntas para ti amor, responde con calma y sinceridad</h1>
-        <div class="padre">
-            <p id="pregunta"></p>    
-            <div class="botom" id="botom_1" onclick="run(0)"></div>
-            <div class="botom" id="botom_2" onclick="run(1)"></div>
-            <div class="botom" id="botom_3" onclick="run(2)"></div>
-            <div class="botom" id="botom_4" onclick="run(3)"></div>
-        </div>
+        <h1>Un Rincón Especial para mi bebesita</h1>
+        <p>Creado con todo el amor por tu bebito</p>
     </header>
-    <div class="container" id="container">
-        <h1>informe de respuestas</h1>
-        <div class="father" id="father"></div>
-        <p>muchas gracias por estar en mi vida amorrrr TE AMOOO❤❤❤</p>
+
+    <div class="container">
+        
+        <h2 class="part-title">Parte 1: Sus Pasatiempos Favoritos</h2>
+        <div class="grid">
+            <section class="card">
+                <h3>1. Escuchar Música</h3>
+                <p>Se que le gusta escuchar variedad de musica como maná, que a mi tambien me encanta jajajaj la amo tanto a esa cosita tan bonita pechocha.</p>
+            </section>
+
+            <section class="card">
+                <h3>2. Trabajar y hacer tarea</h3>
+                <p>Le guta trabajar y hacer tarea y eso me encanta de ella porque es muy responsable por eso amo a mi bebesita de corazon de pollito.</p>
+            </section>
+
+            <section class="card">
+                <h3>3. Hablar conmigo</h3>
+                <p>Yo se que a mi corazon de pollito hermoso le gusta hablar mucho conmigo y a mi tambien y mas cuando es en la noche porque nos ponemos romanticos muy romanticos jajajaja.</p>
+            </section>
+        </div>
+
+        <h2 class="part-title">Parte 2: Sus Cosas Favoritas del Día a Día</h2>
+        <div class="grid">
+            <section class="card">
+                <h3>1. El Chocolate</h3>
+                <p>Un buen Chocolate le alegra el dia a mi bebesita pechocha, y sé perfectamente cómo hacerte sonreír.</p>
+            </section>
+
+            <section class="card">
+                <h3>2. Momentos de descanzo</h3>
+                <p> A veces mi bebesita hermosa duerme en la tarde porque esta muy cansadita de hacer tarea y oficio jajaja, la amo.</p>
+            </section>
+
+            <section class="card">
+                <h3>3. Crear Recuerdos Juntos</h3>
+                <p>Me gustaria tener mas tiempo con ella en persona para tener recuerdos bonitos de nuestro noviazgo.</p>
+            </section>
+        </div>
+
     </div>
+    <h2 style="color: blue;" class="part-title jhonathan">Parte 2: Lo Que Le Gusta a Jhonathan</h2>
+        <div class="grid" style="background-color: rgb(82, 82, 247);">
+            <section class="card jhonathan-card">
+                <h3 style="color: blue;">1. La Calistenia</h3>
+                <p>Superarme a mí mismo en cada entrenamiento, trabajar la fuerza y mantener la disciplina diaria para dar lo mejor de mí.</p>
+            </section>
+
+            <section class="card jhonathan-card">
+                <h3 style="color: blue;">2. La Programación</h3>
+                <p>Crear proyectos desde cero, resolver problemas con código y diseñar cosas increíbles como esta página web.</p>
+            </section>
+
+            <section class="card jhonathan-card">
+                <h3 style="color: blue;">3. Hablar con Edakaris</h3>
+                <p>Mi momento favorito de cualquier día. Compartir ideas, contarnos lo que sea y reírnos juntos, y decirte que te jalare el pelo sin dejarte calva jajaja.</p>
+            </section>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Con mucho cariño, bebito de mi bebesita helmosha ❤️</p>
+    </footer>
+
 </body>
 </html>
