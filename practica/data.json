@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Toyota Corolla",
+    "marca": "Toyota",
+    "precio": 25000,
+    "color": "Blanco",
+    "año": 2024,
+    "transmision": "Automática",
+    "kilometraje": 0,
+    "disponible": true,
+    "img":"assets/suv.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Honda Civic",
+    "marca": "Honda",
+    "precio": 26500,
+    "color": "Gris",
+    "año": 2023,
+    "transmision": "Manual",
+    "kilometraje": 15000,
+    "disponible": true,
+    "img":"assets/chevrolet_two.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Ford Mustang",
+    "marca": "Ford",
+    "precio": 52000,
+    "color": "Rojo",
+    "año": 2024,
+    "transmision": "Automática",
+    "kilometraje": 2500,
+    "disponible": false,
+    "img":"assets/chevrolet.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Tesla Model 3",
+    "marca": "Tesla",
+    "precio": 41000,
+    "color": "Azul",
+    "año": 2022,
+    "transmision": "Automática",
+    "kilometraje": 34000,
+    "disponible": true,
+    "img":"assets/wolkswagen.jpg"
+  }
+]  
